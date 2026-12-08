@@ -10,3 +10,5 @@ wheels/
 .venv
 datasets
 *.bin
+# Model weights and checkpoints
+*.pt
